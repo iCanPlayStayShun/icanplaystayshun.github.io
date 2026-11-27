@@ -1,0 +1,51 @@
+title: "iCanPlayStayShun's video game history"
+description: "A trip down memory lane. Games, replays, ratings, and personal notes from the 1980s to today."
+url: "https://icanplaystayshun.github.io"
+baseurl: ""
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - tools
+  - log.md
+
+periods:
+  - label: "1980s"
+    path: /198x.html
+    entries: 80
+  - label: "1990s"
+    path: /199x.html
+    entries: 78
+  - label: "2000s"
+    path: /200x.html
+    entries: 46
+  - label: "2010s"
+    path: /201x.html
+    entries: 72
+  - label: "2022"
+    path: /2022.html
+    entries: 2
+  - label: "2023"
+    path: /2023.html
+    entries: 15
+  - label: "2024"
+    path: /2024.html
+    entries: 9
+  - label: "2025"
+    path: /2025.html
+    entries: 14
+  - label: "2026"
+    path: /2026.html
+    entries: 6

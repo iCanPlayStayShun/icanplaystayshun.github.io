@@ -1,0 +1,1 @@
+2026-11-27 — Prepared the gaming journal for GitHub Pages with nine Markdown journals, local images, a dark responsive Jekyll theme, navigation, ratings/about page, and publishing instructions; the private blog archive is excluded.
