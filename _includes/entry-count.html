@@ -1,0 +1,8 @@
+{%- assign journal = site.pages | where: "url", include.path | first -%}
+{%- if journal and journal.journal -%}
+  {%- assign journal_html = journal.content | markdownify -%}
+  {%- assign heading_parts = journal_html | split: '<h3' -%}
+  {{- heading_parts.size | minus: 1 -}}
+{%- else -%}
+  0
+{%- endif -%}

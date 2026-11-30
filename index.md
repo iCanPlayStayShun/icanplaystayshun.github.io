@@ -3,6 +3,13 @@ title: "iCanPlayStayShun's video game history"
 home: true
 ---
 
+{% assign total_entries = 0 %}
+{% for period in site.periods %}
+  {% capture entry_count %}{% include entry-count.html path=period.path %}{% endcapture %}
+  {% assign count = entry_count | strip | plus: 0 %}
+  {% assign total_entries = total_entries | plus: count %}
+{% endfor %}
+
 <section class="hero">
   <p class="eyebrow">Since the sweet 80s</p>
   <h1>A lifetime of games.<br><span>A journal of memories.</span></h1>
@@ -12,8 +19,8 @@ home: true
     <a class="text-link" href="{{ '/198x.html' | relative_url }}">Start in the 1980s</a>
   </div>
   <div class="hero-stats" aria-label="Archive summary">
-    <span><strong>322</strong> entries &amp; replays</span>
-    <span><strong>9</strong> journal pages</span>
+    <span><strong>{{ total_entries }}</strong> entries &amp; replays</span>
+    <span><strong>{{ site.periods.size }}</strong> journal pages</span>
     <span><strong>1980–2026</strong> memories collected</span>
   </div>
 </section>
@@ -22,10 +29,11 @@ home: true
   <div class="section-heading"><div><p class="eyebrow">Pick a period</p><h2 id="browse-heading">The journal</h2></div><p>Old favourites, new discoveries,<br>and the occasional replay.</p></div>
   <div class="period-grid">
     {% for period in site.periods %}
+    {% capture entry_count %}{% include entry-count.html path=period.path %}{% endcapture %}
     <a class="period-card" href="{{ period.path | relative_url }}">
       <span class="period-number" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
       <h3>{{ period.label }}</h3>
-      <span class="period-meta">{{ period.entries }} entries <span aria-hidden="true">↗</span></span>
+      <span class="period-meta">{{ entry_count | strip }} entries <span aria-hidden="true">↗</span></span>
     </a>
     {% endfor %}
   </div>
