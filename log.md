@@ -1,3 +1,4 @@
 2026-11-27 — Prepared the gaming journal for GitHub Pages with nine Markdown journals, local images, a dark responsive Jekyll theme, navigation, ratings/about page, and publishing instructions; the private blog archive is excluded.
 2026-11-30 — Designated this directory as the authoritative editing location, retired the duplicate Wiki/, and retained its image verification record without publishing it; original Games/ input remains unchanged.
 2026-11-30 — Reversed the 1980s journal to years 1980–1989 and reversed the entries within each year, preserving notes, ratings, images, and anchors; other journals unchanged.
+2026-11-30 — Reversed the 1990s, 2000s, and 2010s journals to ascending years and reversed entries within each year, preserving all 196 entries and their content; 1980s and 2022–2026 unchanged.
