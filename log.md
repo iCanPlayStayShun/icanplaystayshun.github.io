@@ -22,3 +22,6 @@
 2026-11-30 — Fixed the new Witcher 3 cover link in 2026.md to use standard Markdown and a URL-encoded path relative to the journal.
 2026-11-30 — Made standalone journal images automatically clickable to open their original files, preserving existing thumbnail links, image sizes, and Markdown content.
 2026-11-30 — Added the existing Exit 8 banner image to its 2026 journal entry using a relative, URL-encoded Markdown link.
+2026-11-30 — Appended Doom (2016) (PC) as the latest 2026 entry with a 4/5 rating, Steam PC cover art, and four locally saved full-size gameplay screenshots with linked thumbnails; description left for manual editing.
+2026-11-30 — Constrained journal image-link wrappers to the image width cap, fixing Exit 8's off-center banner and empty clickable space without changing original image files.
+2026-11-30 — Added two Steam PC gameplay screenshots to Exit 8 with local full-size files, clickable thumbnails, and source comments; notes, rating, and entry order unchanged.
