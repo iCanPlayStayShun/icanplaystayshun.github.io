@@ -19,7 +19,9 @@ No custom Actions workflow, paid hosting, analytics, or external fonts are requi
 
 ### Maintain
 
+- This directory is the authoritative journal: make all new entries, corrections, and image additions here. The parent project's `Games/` directory is preserved original input, not an editing location; the former `Wiki/` copy has been retired. There is no synchronization with `Games/`.
 - The nine `198x.md`–`2026.md` files are the journal pages. Edit their Markdown below the YAML front matter.
+- Keep the YAML front matter and the `{% raw %}` / `{% endraw %}` markers intact; write journal content between those markers.
 - Keep game entries at H3 (`###`); decade year sections use H2 (`##`). Ratings remain separate paragraphs.
 - Images live in `Images/`. Existing thumbnails link to the full-size originals. Use relative image paths and URL-encode spaces/parentheses when adding filenames.
 - Use `.html` for website page links, including anchors where needed.
@@ -27,6 +29,7 @@ No custom Actions workflow, paid hosting, analytics, or external fonts are requi
 - Update the summary counts in `index.md` when adding entries.
 - Theme files are `_layouts/default.html`, `assets/site.css`, and `assets/site.js`.
 - `about.md` describes the rating systems; older ratings should not be silently converted to five-star scores.
+- `image-archive.md` preserves the original image download verification record and is excluded from the published website.
 
 Original game notes and ratings are preserved, including replays, missing ratings, and uncertain title/cover choices. Some old blog references may no longer be publicly accessible.
 

@@ -1,1 +1,2 @@
 2026-11-27 — Prepared the gaming journal for GitHub Pages with nine Markdown journals, local images, a dark responsive Jekyll theme, navigation, ratings/about page, and publishing instructions; the private blog archive is excluded.
+2026-11-30 — Designated this directory as the authoritative editing location, retired the duplicate Wiki/, and retained its image verification record without publishing it; original Games/ input remains unchanged.

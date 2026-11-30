@@ -20,6 +20,7 @@ exclude:
   - vendor
   - tools
   - log.md
+  - image-archive.md
 
 periods:
   - label: "1980s"
