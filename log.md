@@ -19,3 +19,6 @@
 2026-11-30 — Alphabetized 1999 as Silver followed by Vib-Ribbon; preserved all entry contents and other years.
 2026-11-30 — Alphabetized every year on the 2000s page with systems first and leading “The” ignored; preserved all 46 entries, contents, and anchors; other journals unchanged.
 2026-11-30 — Documented that entries from 2010 onward must retain their current played order and not be alphabetized; journals unchanged.
+2026-11-30 — Fixed the new Witcher 3 cover link in 2026.md to use standard Markdown and a URL-encoded path relative to the journal.
+2026-11-30 — Made standalone journal images automatically clickable to open their original files, preserving existing thumbnail links, image sizes, and Markdown content.
+2026-11-30 — Added the existing Exit 8 banner image to its 2026 journal entry using a relative, URL-encoded Markdown link.

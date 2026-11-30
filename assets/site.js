@@ -3,6 +3,19 @@
   const journal = document.querySelector(".journal");
   if (!journal) return;
 
+  // Link standalone images to their original files; keep existing thumbnail links.
+  for (const image of journal.querySelectorAll("img")) {
+    if (image.closest("a")) continue;
+    const source = image.getAttribute("src");
+    if (!source) continue;
+    const link = document.createElement("a");
+    link.href = source;
+    link.className = "original-image";
+    link.setAttribute("aria-label", `View original image: ${image.alt || "journal image"}`);
+    image.replaceWith(link);
+    link.append(image);
+  }
+
   // Preserve historic rating scales: only replace literal emoji shortcodes,
   // never infer a numerical score from the old symbols.
   for (const paragraph of journal.querySelectorAll("p")) {
