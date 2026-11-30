@@ -4,3 +4,18 @@
 2026-11-30 — Reversed the 1990s, 2000s, and 2010s journals to ascending years and reversed entries within each year, preserving all 196 entries and their content; 1980s and 2022–2026 unchanged.
 2026-11-30 — Centered single images and wrapping thumbnail rows across journal pages using CSS; Markdown content unchanged.
 2026-11-30 — Automated homepage total, per-period entry counts, and journal-page count using built-in Liquid; standardized Zany Golf's heading (correct total: 323), removed manual counts, and verified rebuild updates with 2022–2026 unchanged.
+2026-11-30 — Alphabetized entries by displayed title within 1987, 1988, and 1989, keeping Amiga 500 first in 1987 and preserving all entry contents; other years unchanged.
+2026-11-30 — Moved Nintendo Game Boy and its image to the beginning of 1989; remaining entries unchanged.
+2026-11-30 — Sorted the two 1988 titles starting with “The” under their following words (Great and Ninja), preserving titles and entry contents.
+2026-11-30 — Sorted The New Zealand Story under N and The Running Man under R within 1989; Nintendo Game Boy remains first and entry contents unchanged.
+2026-11-30 — Alphabetized 1990 entries while keeping 386 SX 25 first; all entry contents and other years unchanged.
+2026-11-30 — Alphabetized all 13 entries in 1991, treating S.W.I.V. as SWIV for sorting; preserved entry contents, anchors, and other years.
+2026-11-30 — Sorted 1992 with Super Nintendo first and games alphabetical, ignoring leading “The”; preserved all 12 entries and their contents, with other years unchanged.
+2026-11-30 — Alphabetized the five 1993 entries, ignoring leading “The”; preserved entry contents, anchors, and all other years.
+2026-11-30 — Alphabetized the four 1994 entries, preserving entry contents, anchors, and all other years.
+2026-11-30 — Alphabetized the three 1996 entries (Quake, Soulblade, Tomb Raider), preserving all contents and anchors; other years unchanged.
+2026-11-30 — Sorted 1997 with Nintendo 64 first and the five games alphabetical; preserved entry contents, anchors, and other years.
+2026-11-30 — Alphabetized the three 1998 entries; preserved all entry contents and other years.
+2026-11-30 — Alphabetized 1999 as Silver followed by Vib-Ribbon; preserved all entry contents and other years.
+2026-11-30 — Alphabetized every year on the 2000s page with systems first and leading “The” ignored; preserved all 46 entries, contents, and anchors; other journals unchanged.
+2026-11-30 — Documented that entries from 2010 onward must retain their current played order and not be alphabetized; journals unchanged.

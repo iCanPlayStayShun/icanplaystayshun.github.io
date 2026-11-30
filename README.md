@@ -23,6 +23,7 @@ No custom Actions workflow, paid hosting, analytics, or external fonts are requi
 - The nine `198x.md`–`2026.md` files are the journal pages. Edit their Markdown below the YAML front matter.
 - Keep the YAML front matter and the `{% raw %}` / `{% endraw %}` markers intact; write journal content between those markers.
 - Keep game entries at H3 (`###`); decade year sections use H2 (`##`). Ratings remain separate paragraphs.
+- Entries from 2010 onward follow the order played; preserve their current order rather than alphabetizing them.
 - Images live in `Images/`. Existing thumbnails link to the full-size originals. Use relative image paths and URL-encode spaces/parentheses when adding filenames.
 - Use `.html` for website page links, including anchors where needed.
 - To add a year, copy an existing yearly page, change its title and permalink, keep `journal: true`, and add its label and link to `periods` in `_config.yml`. Update the latest-journal link and displayed year range in `index.md` as needed, then restart the local preview after changing `_config.yml`.
