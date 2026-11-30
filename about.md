@@ -9,7 +9,7 @@ This is a trip down (my) memory lane. I keep track of the games I played.
 
 Born '77, the earliest games I can remember playing start in the sweet 80s. This list will never be complete; it is a way to keep a vague track of my gaming career.
 
-The journal brings together the original blog entries from 1980–2017 and newer notes from 2022 onward. Entries include hardware, DLCs, unfinished games, and replays. There are no supplied journal entries for 2018–2021.
+This journal brings together the original blog entries from 1980–2017 and newer notes from 2022 onward. Entries include hardware, DLCs, unfinished games, and replays. There are no supplied journal entries for 2018–2021. Those entries might be added manually over time.
 
 ## Ratings
 
