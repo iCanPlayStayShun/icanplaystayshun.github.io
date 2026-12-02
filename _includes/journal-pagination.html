@@ -1,0 +1,31 @@
+{% assign previous_period = nil %}
+{% assign next_period = nil %}
+{% for period in site.periods %}
+  {% if period.path == page.url %}
+    {% unless forloop.first %}
+      {% assign previous_index = forloop.index0 | minus: 1 %}
+      {% assign previous_period = site.periods[previous_index] %}
+    {% endunless %}
+    {% unless forloop.last %}
+      {% assign next_index = forloop.index0 | plus: 1 %}
+      {% assign next_period = site.periods[next_index] %}
+    {% endunless %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% if previous_period or next_period %}
+<nav class="journal-pagination" aria-label="Previous and next journal parts">
+  {% if previous_period %}
+  <a class="journal-previous" href="{{ previous_period.path | relative_url }}" rel="prev">
+    <span class="pagination-direction">← Previous part</span>
+    <span class="pagination-period">{{ previous_period.label | escape }}</span>
+  </a>
+  {% endif %}
+  {% if next_period %}
+  <a class="journal-next" href="{{ next_period.path | relative_url }}" rel="next">
+    <span class="pagination-direction">Next part →</span>
+    <span class="pagination-period">{{ next_period.label | escape }}</span>
+  </a>
+  {% endif %}
+</nav>
+{% endif %}

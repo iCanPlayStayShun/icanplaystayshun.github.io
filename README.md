@@ -27,6 +27,7 @@ No custom Actions workflow, paid hosting, analytics, or external fonts are requi
 - Images live in `Images/`. Existing thumbnails link to the full-size originals. Use relative image paths and URL-encode spaces/parentheses when adding filenames.
 - Standalone journal images automatically link to their original image files when JavaScript is enabled; existing thumbnail links are preserved. For clickable images without JavaScript, use `[![Description](Images/local/cover.jpg)](Images/local/cover.jpg)`.
 - Use `.html` for website page links, including anchors where needed.
+- Previous/next links at the bottom of journal pages are generated automatically by `_includes/journal-pagination.html` from the chronological `periods` list in `_config.yml`.
 - To add a year, copy an existing yearly page, change its title and permalink, keep `journal: true`, and add its label and link to `periods` in `_config.yml`. Update the latest-journal link and displayed year range in `index.md` as needed, then restart the local preview after changing `_config.yml`.
 - Entry counts and the journal-page count are calculated automatically at build time. Each H3 (`###`) heading counts as one entry, including hardware, DLCs, and replays; H2 year headings do not count. Use `###` only for entry titles. No manual count updates are needed.
 - Theme files are `_layouts/default.html`, `assets/site.css`, and `assets/site.js`; `_includes/entry-count.html` calculates entry counts using built-in Liquid and Markdown rendering, without a custom plugin.

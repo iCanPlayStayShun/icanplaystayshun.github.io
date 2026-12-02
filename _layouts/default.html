@@ -31,6 +31,7 @@
     <div class="page-shell{% if page.journal %} journal-shell{% endif %}">
       <main id="main" class="{% if page.journal %}journal{% else %}standard-page{% endif %}">
         {{ content }}
+        {% if page.journal %}{% include journal-pagination.html %}{% endif %}
       </main>
       {% if page.journal %}
       <aside class="journal-sidebar" aria-label="Page contents" hidden>
