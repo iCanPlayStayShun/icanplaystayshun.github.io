@@ -31,3 +31,5 @@
 2026-12-02 — Added the 2018 journal with 11 ordered entries, matching covers and four linked reference screenshots each; retained both Dark Souls replays, corrected Bloodborne to PS4, expanded M.C.L.A., reused matching assets, and updated navigation/documentation to close the journal gap.
 2026-12-02 — Merged 2018 and 2019 into the 2010s journal as year sections with all 19 entries and images preserved; removed standalone pages/navigation links without redirects and updated maintenance guidance.
 2026-12-02 — Added automatic chronological previous/next links at the end of every decade/year journal with responsive styling; first/last pages show only available neighbors and journal contents remain unchanged.
+2026-12-02 — Added the supplied YouTube video link to the Elden Ring (3rd replay) entry in 2023.md; notes, rating, and entry order unchanged.
+2026-12-02 — Added the supplied YouTube video link to the latest Elden Ring Nightreign entry in 2026.md; notes, rating, and entry order unchanged.
