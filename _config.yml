@@ -31,6 +31,10 @@ periods:
     path: /200x.html
   - label: "2010s"
     path: /201x.html
+  - label: "2020"
+    path: /2020.html
+  - label: "2021"
+    path: /2021.html
   - label: "2022"
     path: /2022.html
   - label: "2023"

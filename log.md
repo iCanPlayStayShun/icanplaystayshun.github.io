@@ -25,3 +25,5 @@
 2026-11-30 — Appended Doom (2016) (PC) as the latest 2026 entry with a 4/5 rating, Steam PC cover art, and four locally saved full-size gameplay screenshots with linked thumbnails; description left for manual editing.
 2026-11-30 — Constrained journal image-link wrappers to the image width cap, fixing Exit 8's off-center banner and empty clickable space without changing original image files.
 2026-11-30 — Added two Steam PC gameplay screenshots to Exit 8 with local full-size files, clickable thumbnails, and source comments; notes, rating, and entry order unchanged.
+2026-12-02 — Added the 2021 journal with six entries in supplied order, platform-matched covers and four linked reference screenshots per entry; reused Dark Souls III/Returnal covers and shared Demon's Souls images, added 2021 to navigation, and left ratings/notes blank.
+2026-12-02 — Added the 2020 journal with 14 entries in supplied order, platform-matched covers and four linked reference screenshots each; corrected GTA IV to PS3, used DOS VGA adventure images, reused archive/Turrican assets, and updated navigation and documentation without inventing ratings or notes.

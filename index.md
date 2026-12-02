@@ -37,7 +37,7 @@ home: true
     </a>
     {% endfor %}
   </div>
-  <p class="archive-note">Entries include games, hardware, DLCs, and replays. The original blog journal runs through 2017; the newer notes pick up in 2022.</p>
+  <p class="archive-note">Entries include games, hardware, DLCs, and replays. The original blog journal runs through 2017; the newer journals pick up in 2020.</p>
 </section>
 
 <section class="home-note">

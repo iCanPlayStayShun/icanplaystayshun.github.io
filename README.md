@@ -20,7 +20,7 @@ No custom Actions workflow, paid hosting, analytics, or external fonts are requi
 ### Maintain
 
 - This directory is the authoritative journal: make all new entries, corrections, and image additions here. The parent project's `Games/` directory is preserved original input, not an editing location; the former `Wiki/` copy has been retired. There is no synchronization with `Games/`.
-- The nine `198x.md`–`2026.md` files are the journal pages. Edit their Markdown below the YAML front matter.
+- The eleven decade/year Markdown files (`198x.md`–`201x.md` and `2020.md`–`2026.md`) are the journal pages. Edit their Markdown below the YAML front matter.
 - Keep the YAML front matter and the `{% raw %}` / `{% endraw %}` markers intact; write journal content between those markers.
 - Keep game entries at H3 (`###`); decade year sections use H2 (`##`). Ratings remain separate paragraphs.
 - Entries from 2010 onward follow the order played; preserve their current order rather than alphabetizing them.
