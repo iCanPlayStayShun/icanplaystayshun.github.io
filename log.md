@@ -35,3 +35,4 @@
 2026-12-02 — Added the supplied YouTube video link to the latest Elden Ring Nightreign entry in 2026.md; notes, rating, and entry order unchanged.
 2026-12-06 — Added the supplied local Tennis cartridge picture to the 1981 Tennis (Atari 2600) entry in 198x.md; other entries unchanged.
 2026-12-06 — Added a German PAL Frogger cartridge scan and two PAL Atari 2600 screenshots from Atarimania as local linked images in 198x.md; notes, rating, and entry order preserved.
+2026-12-08 — Added executable run_locally.sh to launch the local Jekyll preview from any working directory and excluded it from the published site.
